@@ -33,7 +33,7 @@ export default function ExercicioTextInput() {
         <View>
             <Text>Campo com múltiplas linhas</Text>
             <TextInput
-                onChangeText={(texto) => { setTextoCampo(texto) }}
+                onChangeText={(textoCampo) => { setTextoCampo(textoCampo) }}
                 value={textoCampo}
                 style={styles.campoTexto}
                 multiline

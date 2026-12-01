@@ -1,5 +1,6 @@
 import ExemploCondicional from '@/components/ExemploCondicional';
 import ExercicioTextInput from '@/components/ExercicioTextInput';
+import ExemploFlatList2 from '@/exemplos/ExemploFlatList2';
 import { useState } from 'react';
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -19,6 +20,7 @@ import ExemploView from '../exemplos/ExemploView';
 
 // Cada exemplo tem export default e pode ser importado/instanciado isoladamente.
 const EXEMPLOS = [
+  { nome: 'Exemplo FlatList 2', Componente: ExemploFlatList2 },
   { nome: 'Exemplo TextInput', Componente: ExercicioTextInput }, 
   { nome: 'Exemplo Condicional', Componente: ExemploCondicional }, 
   { nome: 'Text', Componente: ExemploText },
