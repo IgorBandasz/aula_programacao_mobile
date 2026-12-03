@@ -4,18 +4,13 @@ export default function RootLayout() {
   return (
     <Stack>
       <Stack.Screen
-        name="index"
+        name="(tabs)"
         options={{ headerShown: false }}
       />
 
       <Stack.Screen
-        name="exemplos"
-        options={{ title: 'Exemplos' }}
-      />
-
-      <Stack.Screen
-        name="exercicios"
-        options={{ title: 'Exercícios' }}
+        name="exemploTela"
+        options={{ title: 'Exemplo Tela' }}
       />
     </Stack>
   )

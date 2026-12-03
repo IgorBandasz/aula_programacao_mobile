@@ -7,6 +7,7 @@ import Exercicio4_1 from "@/components/Exercicio4_1";
 import Exercicio4_2 from "@/components/Exercicio4_2";
 import Exercicio4_3 from "@/components/Exercicio4_3";
 import Exercicio4_4 from "@/components/Exercicio4_4";
+import Exercicio6 from "@/components/Exercicio6";
 import { useState } from "react";
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -21,7 +22,8 @@ const EXERCICIOS = [
     { nome: 'Exercício 4.3', Componente: Exercicio4_3 },
     { nome: 'Exercício 4.4', Componente: Exercicio4_4 },
     { nome: 'Atividade 1', Componente: Atividade1 },
-    { nome: 'Atividade 2', Componente: Atividade2 }
+    { nome: 'Atividade 2', Componente: Atividade2 },
+    { nome: 'Exercicio 6', Componente: Exercicio6 }
 ];
 
 export default function Exercicios() {

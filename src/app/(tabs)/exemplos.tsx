@@ -1,23 +1,23 @@
 import ExemploCondicional from '@/components/ExemploCondicional';
 import ExercicioTextInput from '@/components/ExercicioTextInput';
+import ExemploActivityIndicator from '@/exemplos/ExemploActivityIndicator';
+import ExemploButton from '@/exemplos/ExemploButton';
+import ExemploFlatList from '@/exemplos/ExemploFlatList';
 import ExemploFlatList2 from '@/exemplos/ExemploFlatList2';
 import ExemploFlatList3 from '@/exemplos/ExemploFlatList3';
+import ExemploImage from '@/exemplos/ExemploImage';
+import ExemploKeyboardAvoidingView from '@/exemplos/ExemploKeyboardAvoidingView';
+import ExemploPressable from '@/exemplos/ExemploPressable';
+import ExemploScrollView from '@/exemplos/ExemploScrollView';
+import ExemploSectionList from '@/exemplos/ExemploSectionList';
+import ExemploStatusBar from '@/exemplos/ExemploStatusBar';
+import ExemploSwitch from '@/exemplos/ExemploSwitch';
+import ExemploText from '@/exemplos/ExemploText';
+import ExemploTextInput from '@/exemplos/ExemploTextInput';
+import ExemploView from '@/exemplos/ExemploView';
 import { useState } from 'react';
 import { Keyboard, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
-import ExemploActivityIndicator from '../exemplos/ExemploActivityIndicator';
-import ExemploButton from '../exemplos/ExemploButton';
-import ExemploFlatList from '../exemplos/ExemploFlatList';
-import ExemploImage from '../exemplos/ExemploImage';
-import ExemploKeyboardAvoidingView from '../exemplos/ExemploKeyboardAvoidingView';
-import ExemploPressable from '../exemplos/ExemploPressable';
-import ExemploScrollView from '../exemplos/ExemploScrollView';
-import ExemploSectionList from '../exemplos/ExemploSectionList';
-import ExemploStatusBar from '../exemplos/ExemploStatusBar';
-import ExemploSwitch from '../exemplos/ExemploSwitch';
-import ExemploText from '../exemplos/ExemploText';
-import ExemploTextInput from '../exemplos/ExemploTextInput';
-import ExemploView from '../exemplos/ExemploView';
 
 // Cada exemplo tem export default e pode ser importado/instanciado isoladamente.
 const EXEMPLOS = [
