@@ -1,3 +1,4 @@
+import AntDesign from '@expo/vector-icons/AntDesign';
 import { Tabs } from "expo-router";
 
 export default function RootLayout() {
@@ -5,7 +6,11 @@ export default function RootLayout() {
     <Tabs>
       <Tabs.Screen
         name="index"
-        options={{ title: 'Principal' }}
+        options={{ 
+          title: 'Principal',
+          headerShown: false,
+          tabBarIcon: () => <AntDesign name="android" size={24} color="#43ff0f" /> 
+        }}
       />
 
       <Tabs.Screen
