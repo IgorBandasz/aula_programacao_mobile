@@ -3,6 +3,13 @@ import { Button, Text, View } from "react-native";
 
 export default function Index(){
 
+    const numero: number = 5;
+
+    const pessoa = {
+        nome: 'Cláudio',
+        sobrenome: 'Silva'
+    }
+
     const router = useRouter();
     return (
         <View>
@@ -10,7 +17,16 @@ export default function Index(){
 
             <Button 
                 title="Navegar Exemplo Tela"
-                onPress={()=>{router.navigate('/exemploTela')}}/>
+                onPress={()=>{
+                    router.navigate({
+                        pathname: '/exemploTela',
+                        params: {
+                            mensagem: 'Bom sábado',
+                            numero: numero.toString(),
+                            pessoa: JSON.stringify(pessoa)
+                        }
+                    })
+                }}/>
         </View>
     )
 }
